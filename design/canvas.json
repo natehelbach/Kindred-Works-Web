@@ -1,0 +1,320 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-12T13:05:00Z"
+ },
+ "title": "Kindred Works website",
+ "launch": {
+  "view": "focused",
+  "file": "Main.dc.html"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 4820,
+   "title": "Home",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "OurWay.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 4910,
+   "title": "Our Way",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "OurImpact.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 4720,
+   "title": "Our Impact",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "OurProjects.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3620,
+   "title": "Our Projects",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "OurTeam.dc.html": {
+   "x": 0,
+   "y": 5240,
+   "w": 1440,
+   "h": 900,
+   "title": "Our Team",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Press.dc.html": {
+   "x": 1520,
+   "y": 5240,
+   "w": 1440,
+   "h": 1680,
+   "title": "Press",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Contact.dc.html": {
+   "x": 3040,
+   "y": 5240,
+   "w": 1440,
+   "h": 1630,
+   "title": "Contact Us",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Queenswood.dc.html": {
+   "x": 4560,
+   "y": 5240,
+   "w": 1440,
+   "h": 3860,
+   "title": "Project \u2014 Queenswood",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Dunbarton.dc.html": {
+   "x": 0,
+   "y": 10200,
+   "w": 1440,
+   "h": 3320,
+   "title": "Project \u2014 Dunbarton",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Greencedar.dc.html": {
+   "x": 1520,
+   "y": 10200,
+   "w": 1440,
+   "h": 3420,
+   "title": "Project \u2014 Greencedar",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Norval.dc.html": {
+   "x": 3040,
+   "y": 10200,
+   "w": 1440,
+   "h": 3020,
+   "title": "Project \u2014 Norval",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Portland.dc.html": {
+   "x": 4560,
+   "y": 10200,
+   "w": 1440,
+   "h": 2940,
+   "title": "Project \u2014 Portland",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "RegentPark.dc.html": {
+   "x": 6080,
+   "y": 10200,
+   "w": 1440,
+   "h": 2990,
+   "title": "Project \u2014 RegentPark",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "StLukes.dc.html": {
+   "x": 7600,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Project \u2014 StLukes",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "StJames.dc.html": {
+   "x": 0,
+   "y": 14200,
+   "w": 1440,
+   "h": 3520,
+   "title": "Project \u2014 StJames",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Trinity.dc.html": {
+   "x": 1520,
+   "y": 14200,
+   "w": 1440,
+   "h": 3820,
+   "title": "Project \u2014 Trinity",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "WestminsterStCatharines.dc.html": {
+   "x": 3040,
+   "y": 14200,
+   "w": 1440,
+   "h": 3630,
+   "title": "Project \u2014 WestminsterStCatharines",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "WestminsterMississauga.dc.html": {
+   "x": 4560,
+   "y": 14200,
+   "w": 1440,
+   "h": 2710,
+   "title": "Project \u2014 WestminsterMississauga",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "WexfordHeights.dc.html": {
+   "x": 6080,
+   "y": 14200,
+   "w": 1440,
+   "h": 3340,
+   "title": "Project \u2014 WexfordHeights",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "WhiteOaks.dc.html": {
+   "x": 7600,
+   "y": 14200,
+   "w": 1440,
+   "h": 3320,
+   "title": "Project \u2014 WhiteOaks",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "PrivacyPolicy.dc.html": {
+   "x": 6080,
+   "y": 5240,
+   "w": 1440,
+   "h": 3310,
+   "title": "Privacy Policy",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "PhoneMain.dc.html": {
+   "x": 0,
+   "y": 18800,
+   "w": 390,
+   "h": 6860,
+   "title": "Phone \u2014 Home",
+   "is_interactive": true
+  },
+  "PhoneOurProjects.dc.html": {
+   "x": 470,
+   "y": 18800,
+   "w": 390,
+   "h": 10040,
+   "title": "Phone \u2014 Our Projects",
+   "is_interactive": true
+  },
+  "PhoneQueenswood.dc.html": {
+   "x": 940,
+   "y": 18800,
+   "w": 390,
+   "h": 7240,
+   "title": "Phone \u2014 Queenswood",
+   "is_interactive": true
+  },
+  "PhoneContact.dc.html": {
+   "x": 1410,
+   "y": 18800,
+   "w": 390,
+   "h": 3140,
+   "title": "Phone \u2014 Contact Us",
+   "is_interactive": true
+  },
+  "Header.dc.html": {
+   "x": 0,
+   "y": 9000,
+   "w": 1440,
+   "h": 76,
+   "title": "Component \u2014 Header",
+   "expand": "fill"
+  },
+  "Footer.dc.html": {
+   "x": 1520,
+   "y": 9000,
+   "w": 1440,
+   "h": 570,
+   "title": "Component \u2014 Footer",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "OurWay.dc.html",
+  "OurImpact.dc.html",
+  "OurProjects.dc.html",
+  "OurTeam.dc.html",
+  "Press.dc.html",
+  "Contact.dc.html",
+  "Queenswood.dc.html",
+  "Dunbarton.dc.html",
+  "Greencedar.dc.html",
+  "Norval.dc.html",
+  "Portland.dc.html",
+  "RegentPark.dc.html",
+  "StLukes.dc.html",
+  "StJames.dc.html",
+  "Trinity.dc.html",
+  "WestminsterStCatharines.dc.html",
+  "WestminsterMississauga.dc.html",
+  "WexfordHeights.dc.html",
+  "WhiteOaks.dc.html",
+  "PrivacyPolicy.dc.html",
+  "PhoneMain.dc.html",
+  "PhoneOurProjects.dc.html",
+  "PhoneQueenswood.dc.html",
+  "PhoneContact.dc.html",
+  "Header.dc.html",
+  "Footer.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "Site pages",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "t2": {
+   "x": 0,
+   "y": 8700,
+   "text": "Shared components",
+   "kind": "title1",
+   "maxW": 2960
+  },
+  "t3": {
+   "x": 0,
+   "y": 9900,
+   "text": "Project pages",
+   "kind": "title1",
+   "maxW": 8960
+  },
+  "t4": {
+   "x": 0,
+   "y": 18500,
+   "text": "Phone layouts",
+   "kind": "title1",
+   "maxW": 1800
+  }
+ },
+ "designSystems": [
+  {
+   "title": "Kindred Works",
+   "namespace": "kindred-works",
+   "artifact": "611295d7-f6f7-407e-93c0-c2f53b3c6f5c",
+   "version": null,
+   "copiedAt": "2026-12-12T13:05:00Z"
+  }
+ ]
+}

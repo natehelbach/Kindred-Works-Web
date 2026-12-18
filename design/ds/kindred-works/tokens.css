@@ -1,0 +1,62 @@
+/* Kindred Works — generated from tokens.json */
+:root, [data-theme="light"] {
+  --white: #ffffff; /* Primary palette. Page and document ground; logotype may sit on it. Dark green text on white = 15.3:1. */
+  --black: #000000; /* Primary palette. Default logotype ink and body text. On white 21:1, on tan 17:1. Do not set black on dark green (1.4:1). */
+  --tan: #ede6de; /* Primary palette. Warm ground for covers and section dividers (guide's cover and divider pages). Black or dark green text only (17:1 / 12.4:1). */
+  --dark-green: #092b1a; /* Primary palette. Logotype on tan or bright green; text colour for professional print and digital. On white 15.3:1, on tan 12.4:1. Also a full-bleed ground for illustration (white strokes). */
+  --bright-green: #009245; /* Secondary palette — brings life to the identity. Illustration strokes, motifs, accent fields (guide's back cover: dark green logotype on bright green, 3.8:1 — large display type only). As text on white 4.0:1: passes only at 24px+; not for body copy. */
+  --bright-orange: #ff931e; /* Secondary palette — accent. The guide uses it for the small version tag. Fails as text on white (2.2:1) or tan (1.8:1); put black (9.4:1) or dark green (6.9:1) text on it, never it on light grounds. */
+}
+:root {
+  --Radius: 6px;
+  --font-sans: "Brown LL", "Brown", Arial, sans-serif;
+  --font-default: Arial, sans-serif;
+  --text-title: 400 96px/1 var(--font-sans); /* Brown LL Regular, letter spacing -4% (guide). Size measured from the A4 print specimen (~96pt; the guide states no size). Line height not specified — 1 is an assumption. */
+  --text-heading: 400 48px/1.05 var(--font-sans); /* Brown LL Regular, letter spacing -4% (guide). Measured at half the title size on the specimen (~48pt). Line height assumed. */
+  --text-lead: 400 14px/22px var(--font-sans); /* First paragraph tier on the specimen. Letter spacing 0% (guide). Size measured (~14pt); line height assumed from the body ratio. */
+  --text-body: 400 11px/17px var(--font-sans); /* Second paragraph tier. Letter spacing 0% (guide). ~11pt on a 17pt line, measured from the specimen. Print scale — a screen scale is not yet defined. */
+  --text-small: 400 9px/14px var(--font-sans); /* Third paragraph tier and the guide's own side notes and running heads. ~9pt on a 14pt line, measured. Print scale only; too small for screens. */
+  --text-fallback-body: 400 11px/17px var(--font-default); /* Arial, only where default fonts are all that is available: emails, Word documents, PowerPoint (guide). */
+}
+.title {
+  font-family: var(--font-sans);
+  font-size: 96px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+.heading {
+  font-family: var(--font-sans);
+  font-size: 48px;
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+.lead {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 17px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-sans);
+  font-size: 9px;
+  line-height: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.fallback-body {
+  font-family: var(--font-default);
+  font-size: 11px;
+  line-height: 17px;
+  font-weight: 400;
+  letter-spacing: 0;
+}

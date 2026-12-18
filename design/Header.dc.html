@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site header</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/kindred-works/tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:"Brown LL";src:url(/_blob/be990c105707258b9831b8f5ccf2a4d6) format("woff2");font-weight:400;font-display:swap}
+body{margin:0}
+</style>
+</helmet>
+<header ref="{{ rootRef }}" style="font-family: 'Brown LL', 'Brown', Arial, sans-serif; color: #000000; background: #ffffff; border-bottom: 1px solid #ede6de">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; min-height: 76px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-top: 12px; padding-bottom: 12px">
+<a href="Main.dc.html" aria-label="Kindred Works home" style="display: flex; align-items: center; min-height: 44px; text-decoration: none">
+<img src="/_blob/5bfd36fc8a5c8221c9e1a85afa7d8409" alt="Kindred Works" style="display: block; height: 24px; width: auto">
+</a>
+<sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 28px">
+<sc-for list="{{ items }}" as="item" hint-placeholder-count="5">
+<a href="{{ item.href }}" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: #000000; text-decoration: none; border-bottom: 2px solid {{ item.line }}">{{ item.label }}</a>
+</sc-for>
+</nav>
+</sc-if>
+<sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{ toggle }}" aria-label="{{ menuLabel }}" aria-expanded="{{ open }}" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 0; color: #000000; cursor: pointer">
+<sc-if value="{{ closed }}" hint-placeholder-val="{{ true }}">
+<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</sc-if>
+<sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
+<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</sc-if>
+</button>
+</sc-if>
+</div>
+<sc-if value="{{ showDrawer }}" hint-placeholder-val="{{ false }}">
+<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; display: flex; flex-direction: column; padding-top: 8px; padding-bottom: 24px; border-top: 1px solid #ede6de">
+<sc-for list="{{ items }}" as="item" hint-placeholder-count="5">
+<a href="{{ item.href }}" style="display: flex; align-items: center; min-height: 52px; font-size: 22px; letter-spacing: -0.02em; color: #000000; text-decoration: none; border-bottom: 1px solid #ede6de">{{ item.label }}</a>
+</sc-for>
+</nav>
+</sc-if>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 76}, "active": {"editor": "enum", "options": ["none", "home", "impact", "projects", "way", "team", "press", "contact"], "default": "home"}}'>
+class Component extends DCLogic {
+renderVals() {
+const a = this.props.active ?? 'home';
+const nav = [['impact','Our Impact','OurImpact.dc.html'],['projects','Our Projects','OurProjects.dc.html'],['way','Our Way','OurWay.dc.html'],['team','Our Team','OurTeam.dc.html'],['contact','Contact Us','Contact.dc.html']];
+const st = this.state || {};
+const narrow = !!st.narrow, open = narrow && !!st.open;
+if (!this._ref) this._ref = (el) => { if (el && !this._ro && typeof ResizeObserver !== 'undefined') { this._ro = new ResizeObserver((e) => { const n = e[0].contentRect.width < 760; if (n !== !!(this.state || {}).narrow) this.setState({ narrow: n, open: false }); }); this._ro.observe(el); } };
+return { rootRef: this._ref, wide: !narrow, narrow, open, closed: !open, showDrawer: open, menuLabel: open ? 'Close menu' : 'Open menu', toggle: () => this.setState({ open: !open }), items: nav.map(([k, label, href]) => ({ label, href, line: k === a ? '#092b1a' : 'transparent' })) };
+}
+componentWillUnmount() {
+if (this._ro) this._ro.disconnect();
+}
+}
+</script>
+</body>
+</html>

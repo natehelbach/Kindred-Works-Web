@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Contact Us — Kindred Works</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/kindred-works/tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:"Brown LL";src:url(/_blob/be990c105707258b9831b8f5ccf2a4d6) format("woff2");font-weight:400;font-display:swap}
+body{margin:0;background:#ffffff}
+a{color:inherit}a:hover{color:#009245}
+</style>
+</helmet>
+<div style="font-family: 'Brown LL', 'Brown', Arial, sans-serif; color: #092b1a; background: #ffffff">
+<dc-import name="Header" active="contact" hint-size="100%,76px"></dc-import>
+<section style="display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 480px; background: #092b1a; color: #ffffff; padding: 96px 64px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 20px">
+<h1 style="margin: 0; font-size: 56px; line-height: 1.05; letter-spacing: -0.04em; font-weight: 400; margin-bottom: 12px">Kindred Works</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 440px">To find out more on how to work with us, reach out at <a href="mailto:info@kindredworks.ca" style="color: #ffffff">info@kindredworks.ca</a></p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 440px">Have thoughts on our existing projects? Email us at <a href="mailto:community@kindredworks.ca" style="color: #ffffff">community@kindredworks.ca</a></p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 440px">Interested in joining our waitlist? Email us at <a href="mailto:living@kindredworks.ca" style="color: #ffffff">living@kindredworks.ca</a></p>
+</div>
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; background: #ede6de">
+<img src="/_blob/569624e944ce8502c5b103cdf27845e7" alt="Two residents cooking together in an accessible kitchen" style="display: block; width: 100%; height: 420px; object-fit: cover">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form style="display: flex; flex-direction: column; gap: 24px; padding: 64px; box-sizing: border-box; max-width: 620px; width: 100%; align-self: center">
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; letter-spacing: -0.04em; font-weight: 400; font-size: 36px">Join our journey</h2>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px">Name<input type="text" style="font: inherit; font-size: 16px; color: #092b1a; background: transparent; border: 0; border-bottom: 1px solid #092b1a; padding: 8px 0 10px; outline-offset: 4px"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px">Email<input type="email" style="font: inherit; font-size: 16px; color: #092b1a; background: transparent; border: 0; border-bottom: 1px solid #092b1a; padding: 8px 0 10px; outline-offset: 4px"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px">Message<textarea rows="4" style="font: inherit; font-size: 16px; color: #092b1a; background: transparent; border: 0; border-bottom: 1px solid #092b1a; padding: 8px 0 10px; outline-offset: 4px; resize: vertical"></textarea></label>
+<button type="button" style="align-self: flex-start; font: inherit; font-size: 16px; min-height: 48px; padding: 0 28px; color: #ffffff; background: #092b1a; border: 0; border-radius: 6px; cursor: pointer" onClick="{{ send }}">Get in touch</button>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 64px; box-sizing: border-box; max-width: 620px; width: 100%; align-self: center">
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; letter-spacing: -0.04em; font-weight: 400; font-size: 36px">Thank you</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">We’ve received your message and will be in touch soon.</p>
+<button type="button" onClick="{{ reset }}" style="align-self: flex-start; font: inherit; font-size: 16px; min-height: 48px; padding: 0 28px; color: #092b1a; background: transparent; border: 1px solid #092b1a; border-radius: 6px; cursor: pointer">Send another message</button>
+</div>
+</sc-if>
+</div>
+</section>
+<dc-import name="Footer" hint-size="100%,570px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 1630}}'>
+class Component extends DCLogic {
+renderVals() {
+const sent = !!(this.state && this.state.sent);
+return { sent, notSent: !sent, send: () => this.setState({ sent: true }), reset: () => this.setState({ sent: false }) };
+}
+}
+</script>
+</body>
+</html>
