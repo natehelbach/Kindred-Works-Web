@@ -10,3 +10,5 @@ Source files of the "Kindred Works website" redesign in Claude
 These open in Claude, not a plain browser: images and the font are referenced as
 `/_blob/…` and live inside Claude, and pages pull in `Header`/`Footer` via `<dc-import>`.
 The static site at the repo root is the separate WordPress mirror.
+
+A plain-HTML build that opens in any browser is in `../redesign/`.
